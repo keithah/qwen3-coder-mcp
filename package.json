@@ -1,0 +1,27 @@
+{
+  "name": "qwen3-coder-mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Qwen3-Coder integration with Claude Code",
+  "type": "module",
+  "main": "qwen3-mcp-server.js",
+  "bin": {
+    "qwen3-coder-mcp": "./qwen3-mcp-server.js"
+  },
+  "scripts": {
+    "start": "node qwen3-mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "claude-code",
+    "qwen3-coder",
+    "ollama",
+    "ai",
+    "code-assistant"
+  ]
+}
