@@ -2,6 +2,10 @@
 
 This setup integrates Qwen3-Coder (30B parameter model) with Claude Code via the Model Context Protocol (MCP), optimized for 64GB RAM systems.
 
+<a href="https://glama.ai/mcp/servers/@keithah/qwen3-coder-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@keithah/qwen3-coder-mcp/badge" alt="Qwen3-Coder Server MCP server" />
+</a>
+
 ## Features
 
 - **Qwen3-Coder 30B**: Latest and most powerful Qwen Coder model with exceptional coding capabilities
