@@ -11,7 +11,7 @@
     "start": "node qwen3-mcp-server.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.25.2"
+    "@modelcontextprotocol/sdk": "^1.26.0"
   },
   "engines": {
     "node": ">=18"
